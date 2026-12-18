@@ -2,9 +2,33 @@
 
 把一张参考图 + 一句话想法，变成一条能直接生成的 10 秒竖屏热舞视频。
 
-这套模板来自连续多日的真实生产与抽帧复盘：同一套构图与锚点规则，产出了网球服、女团风、复古迪斯科、街头银灰发、千禧耳机等一系列成片，在抖音收获数万粉丝、十几万点赞。
+这套模板来自连续多日的真实生产与抽帧复盘：同一套构图与锚点规则，产出了网球服、女团风、复古迪斯科、街头银灰发、千禧耳机等一系列成片，在抖音从零涨到 1.36 万粉丝、9.87 万获赞。
 
 **核心原则：构图先于动作，锚点先于颜值，验收先于发布。**
+
+## 真实数据（2026-12-18 截图）
+
+同一套模板连续发布数日后的抖音后台数据：
+
+| 指标 | 数据 |
+|---|---|
+| 粉丝 | 1.36 万 |
+| 获赞 | 9.87 万 |
+| 单条最高播放 | 36.2 万 |
+| 截图中 11 条作品播放合计 | 241.3 万 |
+| 单条播放区间 | 11.7 万 – 36.2 万 |
+
+![抖音主页数据](assets/douyin-profile.jpg)
+![作品播放数据](assets/douyin-works.jpg)
+
+## 示例成片
+
+灰色挂脖背心 + 黑色棒球帽 + 水泥墙街头，10 秒竖屏一镜到底。5 秒处扭身回眸，结尾走近定格触帽檐——就是本 Skill 的标准结构。
+
+[![示例成片封面](assets/demo-cover.jpg)](examples/demo-grey-cap-street.mp4)
+
+▶ [点击播放示例视频](examples/demo-grey-cap-street.mp4)（720×1280，24fps，10.0 秒）
+
 
 ## 方法速览
 
@@ -37,7 +61,8 @@ git clone https://github.com/jiajinchen211320-alt/muse-hot-dance-director.git \
 ├── skill.yaml                      # Muse 技能描述
 ├── references/failure-log.md       # 翻车实录：每条规则背后的真实失败
 ├── templates/dance-prompt-template.md
-├── examples/clip-log.md            # 成片记录
+├── examples/                       # 成片记录 + 示例视频
+├── assets/                         # 数据截图与封面
 └── scripts/extract_frames.py       # 抽帧验收脚本
 ```
 
