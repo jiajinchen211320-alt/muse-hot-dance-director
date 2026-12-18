@@ -18,7 +18,7 @@
 ## 安装
 
 ```bash
-git clone https://github.com/<你的用户名>/muse-hot-dance-director.git \
+git clone https://github.com/jiajinchen211320-alt/muse-hot-dance-director.git \
   ~/workspace/custom-skills/muse-hot-dance-director
 ```
 
